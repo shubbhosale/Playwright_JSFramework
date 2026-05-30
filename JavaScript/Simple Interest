@@ -1,0 +1,7 @@
+let principal = 10000;
+let Rate = 5;
+let Time = 2;
+
+let SI = (principal * Rate * Time) / 100;
+
+console.log("Simple Interest = " + SI);
